@@ -1,0 +1,27 @@
+{
+  "id": "superai-hello-ecom",
+  "slug": "hello-ecommerce-plugin",
+  "name_en": "Hello E-Commerce Copy Helper",
+  "name_zh": "电商卖点文案示例插件",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ecommerce",
+    "copywriting",
+    "example",
+    "电商",
+    "卖点文案"
+  ],
+  "summary_en": "Minimal 30-line example plugin generating bilingual e-commerce titles, bullet USPs, and SEO tags.",
+  "summary_zh": "极简 30 行垂直场景示例插件，一键生成双语电商商品标题、核心卖点与搜索标签。",
+  "homepage": "https://superai.fan/plugins/hello-ecommerce-plugin",
+  "repository": "https://github.com/superai-fan/superai-desktop",
+  "zero_trust_verified": true
+}

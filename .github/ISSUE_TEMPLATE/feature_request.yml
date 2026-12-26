@@ -1,0 +1,28 @@
+name: Feature Request / 需求建议
+description: Propose a new capability, desktop workflow, or Plugin SDK enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Target Area / 目标方向
+      options:
+        - SuperAI Desktop Clients (HARNESS / CODE / LOCAL / DOCS / AGENT / STUDIO)
+        - Plugin SDK (Python / TypeScript / MCP / DSH)
+        - 23-Category Plugin Marketplace
+        - Documentation & Examples
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement / 使用场景与痛点
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / 建议方案
+    validations:
+      required: true
